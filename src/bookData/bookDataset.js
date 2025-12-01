@@ -1,4 +1,4 @@
-// Intial Data for Books to retrieve.(bookDataset.js)
+// Intial Data for Books to retrieve.
 export const initialBooks = [
   {
     id: '1',
