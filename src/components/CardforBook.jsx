@@ -1,4 +1,4 @@
-//component to display individual book details in a card format(CardforBook.jsx)
+//component to display individual book details in a card formatgit add src/components/CardforBook.jsx
 import { Link } from "react-router-dom";
 
 function CardforBook({ book }) {
