@@ -1,4 +1,4 @@
-// Main application component for the library application along with route definitions
+// Main  component for the library application along with route definitions
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/NavBar";
 import Home from "./pages/Home";
