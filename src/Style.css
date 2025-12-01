@@ -1,0 +1,249 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  color: #1e1e1e;
+  background: linear-gradient(140deg, #f2e9ff, #f7f1ff);
+}
+
+.container {
+  padding: 30px 10px;
+  max-width: 1100px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  box-sizing: border-box;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+  color: white;
+  width: 100%;
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 6px 18px rgba(50, 0, 70, 0.18);
+}
+
+.logo {
+  color: white;
+  font-weight: 700;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.nav-links {
+  align-items: center;
+  display: flex;
+}
+
+.nav-links a {
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #f7e6ff;
+  transition: 0.25s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* BOOK GRID */
+.book-grid {
+  margin-top: 20px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.book-card {
+  padding: 18px;
+  border: 1px solid #ead9f8;
+  background: white;
+  border-radius: 14px;
+  transition: 0.25s;
+  box-shadow: 0 8px 20px rgba(90, 0, 110, 0.10);
+}
+
+.book-card:hover {
+  box-shadow: 0 12px 26px rgba(90, 0, 110, 0.18);
+  transform: translateY(-6px);
+}
+
+.book-card h3 {
+  margin-bottom: 8px; 
+  font-size: 20px; 
+  background: linear-gradient(100deg, #7b1fa2, #c770ff); -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent;
+}
+
+.book-card a {
+  color: #7b1fa2;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.book-card a:hover {
+  color: #4a1266;
+}
+
+/* CATEGORY TAGS */
+.category-list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+  padding: 0;
+  list-style: none;
+}
+
+.category-list li {
+  color: white;
+  padding: 6px 14px;
+  font-size: 13px;
+  background: linear-gradient(120deg, #8e24aa, #ba68c8);
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.category-list li:hover {
+  background: linear-gradient(120deg, #6a1b9a, #ab47bc);
+}
+
+/* FORMS */
+.form {
+  margin: 50px auto;
+  width: 100%;
+  max-width: 500px;
+  padding: 32px;
+  background: white;
+  border: 1px solid #e3caf3;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(90, 0, 110, 0.18);
+}
+
+.form-control {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-control label {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-control input,
+.form-control textarea {
+  padding: 12px 14px;
+  background: #fbf7ff;
+  font-size: 15px;
+  border: 1px solid #e2d0f7;
+  border-radius: 10px;
+  transition: 0.25s;
+}
+
+.form-control input:focus,
+.form-control textarea:focus {
+  outline: none;
+  border-color: #8e24aa;
+  box-shadow: 0 0 0 3px rgba(142, 36, 170, 0.22);
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #7b1fa2, #ba68c8);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #6a1b9a, #a957c0);
+}
+
+/* ERRORS */
+.error {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #b30000;
+}
+
+/* SEARCH BAR */
+.search-bar input {
+  padding: 14px;
+  width: 100%;
+  font-size: 15px;
+  background: #faf5ff;
+  border: 1px solid #e2cef8;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  transition: 0.25s;
+}
+
+.search-bar input:focus {
+  box-shadow: 0 0 0 3px rgba(142, 36, 170, 0.22);
+  border-color: #8e24aa;
+}
+
+/* HAMBURGER */
+.menu-btn {
+  width: 36px;
+  height: 36px;
+  display: none;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  line-height: 36px;
+  text-align: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* MOBILE NAV (150px–500px) */
+@media (max-width: 500px) and (min-width: 150px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 54px;
+    right: 14px;
+    display: none;
+    z-index: 10;
+    width: 170px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 6px 14px rgba(60, 0, 70, 0.18);
+    padding: 8px 0;
+    flex-direction: column;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+    padding: 9px 14px;
+    text-align: left;
+    color: #7b1fa2;
+  }
+}
