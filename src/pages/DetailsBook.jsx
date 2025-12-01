@@ -1,4 +1,4 @@
-//page to display detailed information about a specific book(DetailsBook.jsx)
+//page to display detailed information about a specific book
 import { useParams, useNavigate } from "react-router-dom";
 import { useSelector } from "react-redux";
 import Navbar from "../components/NavBar";
