@@ -1,4 +1,4 @@
-//page to browse and search books in the library (BrowseBooks.jsx)
+//page to browse and search books in the library 
 import { useSelector } from "react-redux";
 import { useParams, useSearchParams } from "react-router-dom";
 import Navbar from "../components/NavBar";
