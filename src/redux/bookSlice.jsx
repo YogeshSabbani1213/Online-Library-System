@@ -1,4 +1,4 @@
-//redux slice to manage the books state in the library application(booksSlice.jsx)
+//redux slice to manage the books state in the library application
 import { createSlice, nanoid } from "@reduxjs/toolkit";
 import { initialBooks } from "../bookData/bookDataset";
 
