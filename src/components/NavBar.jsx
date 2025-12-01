@@ -1,4 +1,4 @@
-//component(NavBar.jsx)
+//component for Navigation to different windows
 import { Link, NavLink } from "react-router-dom";
 import { useState } from "react";
 
