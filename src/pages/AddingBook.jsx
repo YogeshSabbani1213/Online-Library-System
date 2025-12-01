@@ -1,4 +1,4 @@
-//page to add a new book to the library(AddingBook.jsx)
+//page to add a new book to the library
 import { useState } from "react";
 import { useDispatch } from "react-redux";
 import { addBook } from "../redux/bookSlice";
