@@ -1,4 +1,4 @@
-//store configuration for the Redux state management(store.js)
+//store configuration for the Redux state management
 import { configureStore } from '@reduxjs/toolkit';
 import booksReducer from "./bookSlice";
 
