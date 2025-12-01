@@ -1,4 +1,4 @@
-//page->(NotFound.jsx)
+//page for not found message in application
 
 import { Link, useLocation } from "react-router-dom";
 
