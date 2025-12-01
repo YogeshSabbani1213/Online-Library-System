@@ -1,4 +1,4 @@
-//page for the home screen of the library application(home.jsx)
+//page for the home of the library application
 import Navbar from "../components/NavBar";
 import { useSelector } from "react-redux";
 import CardforBook from "../components/CardforBook";
